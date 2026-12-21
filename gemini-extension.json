@@ -1,0 +1,15 @@
+{
+  "name": "har2mcp",
+  "version": "0.1.0",
+  "description": "100% free, zero-key offline CLI, MCP server & 5 Agent Skills converting Chrome DevTools .har captures into secret-redacted JSON API endpoint",
+  "mcpServers": {
+    "har2mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:open-data-benchmarks/har2mcp",
+        "mcp"
+      ]
+    }
+  }
+}
