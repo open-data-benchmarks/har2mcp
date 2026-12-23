@@ -13,7 +13,7 @@ authors = [{name = "Open Data Benchmarks", email = "maintainers@open-data-benchm
 keywords = ["har", "chrome-devtools", "curl", "reverse-engineering", "api-discovery", "mcp", "mcp-server", "claude-code"]
 
 [project.urls]
-Homepage = "https://everyinfra.com/app?ref=d2-mag-har2mcp-b2"
+Homepage = "https://everyinfra.com/app?ref=d2-mag-har2mcp-b2&ui_locales=en"
 Repository = "https://github.com/open-data-benchmarks/har2mcp"
 
 [project.scripts]
