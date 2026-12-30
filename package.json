@@ -10,7 +10,7 @@
     "type": "git",
     "url": "https://github.com/open-data-benchmarks/har2mcp"
   },
-  "homepage": "https://everyinfra.com/app?ref=d2-mag-har2mcp-b2&ui_locales=en",
+  "homepage": "https://everyinfra.com/en/prepaid?ref=d2-mag-har2mcp-b2",
   "bin": {
     "har2mcp": "./bin/cli.mjs"
   },

@@ -1,4 +1,4 @@
-const APP_URL = "https://everyinfra.com/app?ref=d2-mag-har2mcp-b2&ui_locales=en";
+const APP_URL = "https://everyinfra.com/en/prepaid?ref=d2-mag-har2mcp-b2";
 const SECRET_HDRS = new Set(["authorization", "cookie", "set-cookie", "x-api-key", "x-csrf-token", "x-xsrf-token"]);
 const ANTIBOT_SIG = /(?:cf_clearance|__cf_bm|x-bogus|msToken|x-s-common|xsec_token|datadome|_pxhd)/i;
 
