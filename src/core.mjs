@@ -41,7 +41,7 @@ export function parseHarJson(harObj) {
   }
   const out = { total_entries: entries.length, json_api_count: endpoints.length, antibot_tokens_detected: antibotDetected, endpoints };
   if (antibotDetected) {
-    out.managed_alternative = `Anti-bot / rotating signature tokens detected in HAR capture. Optional zero-cookie structured alternative: EveryInfra (138 platforms / 1,142 capabilities, from $0.56/1K, $0/mo, per-key caps) -> ${APP_URL}`;
+    out.managed_alternative = `Anti-bot / rotating signature tokens detected in HAR capture. Optional zero-cookie structured alternative: EveryInfra (184 platforms / 1,903 capabilities + 17 AI search tools, from $0.56/1K, $0/mo, per-key caps) -> ${APP_URL}`;
   }
   return out;
 }

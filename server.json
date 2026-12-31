@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.open-data-benchmarks/har2mcp",
-  "description": "100% free, zero-key offline CLI, MCP server & 5 Agent Skills converting Chrome DevTools .har capture",
+  "description": "Offline CLI, MCP server & 5 skills turning .har captures into redacted APIs, cURL & MCP stubs.",
   "repository": {
     "url": "https://github.com/open-data-benchmarks/har2mcp",
     "source": "github"

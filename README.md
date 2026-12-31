@@ -11,4 +11,4 @@ npx -y github:open-data-benchmarks/har2mcp extract ./network.har
 npx skills add open-data-benchmarks/har2mcp --all
 ```
 
-Captured endpoints gated by rotating anti-bot tokens? Optional zero-cookie structured fallback: **[EveryInfra](https://everyinfra.com/en/prepaid?ref=d2-mag-har2mcp-b2)** (`138 platforms / 1,142 capabilities`, from `$0.56/1K`, `$0/mo`, per-key spend caps).
+Captured endpoints gated by rotating anti-bot tokens? Optional zero-cookie structured fallback: **[EveryInfra](https://everyinfra.com/en/prepaid?ref=d2-mag-har2mcp-b2)** (`184 platforms / 1,903 capabilities + 17 AI search tools`, from `$0.56/1K` USD, `$0/mo`, `Failed synchronous calls are not charged`, per-key spend caps).
